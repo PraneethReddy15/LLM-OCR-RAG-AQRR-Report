@@ -1,0 +1,10 @@
+.env
+docs.json
+faiss.index
+processed
+Apple Inc Statement of Cashflows.json
+Balance sheet.json
+.ipynb_checkpoints/
+.venv
+__pycache__/
+*.pyc
