@@ -31,5 +31,5 @@ def build_index_from_jsons(json_paths, index_path="faiss.index"):
     index = faiss.IndexFlatL2(dim)
     index.add(embeddings)
     faiss.write_index(index, index_path)
-    print(f"✅ Saved FAISS index with {len(docs)} documents to {index_path}")
+    print(f"Saved FAISS index with {len(docs)} documents to {index_path}")
     return index, docs

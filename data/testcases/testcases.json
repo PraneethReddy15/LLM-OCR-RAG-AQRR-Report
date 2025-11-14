@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "What is the fiscal year end date for this Form 10-K?"
+  },
+  {
+    "id": 2,
+    "question": "What is the Commission File Number listed on this Form 10-K?"
+  },
+  {
+    "id": 3,
+    "question": "How many shares of common stock were issued and outstanding as of October 17, 2025?"
+  },
+  {
+    "id": 4,
+    "question": "In which city and state is Apple Inc.'s principal executive office located, according to this filing?"
+  },
+  {
+    "id": 5,
+    "question": "List the main product lines Apple reports in the Business section (e.g., iPhone, Mac, etc.)."
+  },
+  {
+    "id": 6,
+    "question": "Which geographic segments does Apple use for reporting (e.g., Americas, Europe, etc.)?"
+  },
+  {
+    "id": 7,
+    "question": "According to the filing, what types of services does Apple provide under its 'Services' category?"
+  },
+  {
+    "id": 8,
+    "question": "What does the Company say about its reliance on single or limited sources for certain components?"
+  },
+  {
+    "id": 9,
+    "question": "Summarize the key macroeconomic risks to Apple's business as described in the Risk Factors section."
+  },
+  {
+    "id": 10,
+    "question": "How many full-time equivalent employees did Apple have as of September 27, 2025?"
+  }
+]
